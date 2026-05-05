@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DAassignment/DAassignment.vcxproj" Id="79acdd03-6393-4cd9-92b4-7fdef517ba51" />
+</Solution>
